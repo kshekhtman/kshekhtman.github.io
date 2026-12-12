@@ -171,6 +171,7 @@ html.three .idx .pinbox{position:sticky;top:0;height:100svh}
 .idx .pc b{font:var(--dw) clamp(17px,1.8vw,28px)/1.02 var(--disp);letter-spacing:-.03em;position:relative}
 :root:not(.gs) .idx .pc{translate:-50% -50%}
 .idx .pc.k-ink,.idx .pc.k-cob,.idx .pc.k-tan{color:var(--white)}
+.idx .pc.ch{background:#fdfbf5}.idx .pc.ch img{object-fit:contain;padding:12% 10%}
 .idx .pc.sl{background:#fff;padding:0;justify-content:center}.idx .pc.sl img{position:static;height:auto;object-fit:contain}
 .idx .pc small{font:500 12px/1.3 var(--sans);position:relative;opacity:.85}
 .idx .cap{position:absolute;left:0;right:0;bottom:-40px;text-align:center;font-size:15px;color:var(--pm)}
@@ -201,7 +202,7 @@ html.three .idx .pinbox{position:sticky;top:0;height:100svh}
 .flow2 li span{font-size:13px;color:var(--pm2)}
 .flow2 li b{font:var(--dw) clamp(18px,1.6vw,22px)/1.2 var(--disp);letter-spacing:-.015em}
 .flow2 p{font-size:13px;color:var(--pm2);margin-top:4px}
-.pdeck{width:100%;display:grid;gap:12px}.pdeck figure{margin:0}.pdeck .sl2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pdeck .sl2 img{width:100%;border-radius:8px;display:block}.pdeck .demo{justify-self:start;color:var(--pg);font-weight:600;font-size:15px}
+.pdeck{width:100%;display:grid;gap:12px}.pdeck figure{margin:0}.pdeck .sl2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pdeck .sl2 img{width:100%;border-radius:8px;display:block}.case2 .fr .demo{justify-self:start;display:inline-flex;align-items:center;border-radius:999px;padding:11px 20px;background:var(--pg);color:var(--pk);font-weight:600;font-size:15px;text-decoration:none}.case2 .fr .demo:hover{background:var(--white)}.case2 .fr .try{margin-top:16px;justify-self:center}
 .duo{display:grid;gap:12px;width:100%}
 .duo div{border-radius:16px;padding:24px;color:var(--pk)}
 .duo div span{display:block;font-size:13px;margin-bottom:8px}
@@ -274,9 +275,11 @@ html.three .idx .pinbox{position:sticky;top:0;height:100svh}
 /* 7 the send-off and the black footer */
 .outro{position:relative;overflow:hidden;text-align:center;padding-block:clamp(140px,24vh,240px)}
 .outro .fly{position:absolute;inset:0;pointer-events:none}
-.outro .fly .pc2{position:absolute;width:clamp(90px,8vw,130px);aspect-ratio:3/4;border-radius:10px;overflow:hidden;box-shadow:0 30px 50px -24px rgb(var(--shade)/.5);display:flex;flex-direction:column;justify-content:space-between;padding:10px}
+.outro .fly .pc2{position:absolute;width:clamp(92px,8.4vw,132px);aspect-ratio:1;border-radius:14px;overflow:hidden;box-shadow:0 30px 50px -24px rgb(var(--shade)/.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px;text-align:center;color:var(--pk)}
+.outro .fly .pc2.k-cob,.outro .fly .pc2.k-ink,.outro .fly .pc2.k-tan{color:var(--white)}
+.outro .fly .pc2 small{font:500 11.5px/1.2 var(--sans);opacity:.85}
 .outro .fly .pc2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.outro .fly .pc2 b{font:500 26px/.95 var(--sans);letter-spacing:-.04em;position:relative}
+.outro .fly .pc2 b{font:500 clamp(22px,2.1vw,32px)/.95 var(--sans);letter-spacing:-.04em;position:relative}
 .outro .h{position:relative;max-width:12ch;margin:0 auto}
 .outro .acts{position:relative;display:flex;gap:12px;justify-content:center;margin-top:36px;flex-wrap:wrap}
 .foot{background:var(--black);color:var(--pg);padding:56px 0 32px;overflow:hidden}
@@ -357,9 +360,9 @@ html.gs .idx .pinbox{position:sticky;top:0;height:100svh}
     </ol>
     <div class="side" aria-hidden="true">
       <div class="grp" data-cap="<b>SteelSeries</b>, an agent that answers sales questions"><div class="pc k-cob"><b>“How are sales for this mouse?”</b><small>Asked in plain English</small></div><div class="pc k-ink"><b>Semantic models</b><small>Fabric, SQL, Excel</small></div><div class="pc k-sky"><b>An agent that answers</b><small>Built for Global Commercial Operations</small></div></div>
-      <div class="grp" data-cap="<b>Treasury, OFAC</b>, one number per measure"><div class="pc k-sky"><b>500+ spaces</b><small>Floor plan inventory</small></div><div class="pc"><img src="assets/treasury_card.webp" alt=""></div><div class="pc k-min"><b>One number per measure</b><small>Power BI for six senior directors</small></div></div>
-      <div class="grp" data-cap="<b>Harper</b>, a voice course planner"><div class="pc"><img src="assets/harper_talk.webp" alt=""></div><div class="pc k-sky"><b>40 classmates</b><small>used it to register for Winter courses</small></div><div class="pc"><img src="assets/harper_check.webp" alt=""></div></div>
-      <div class="grp" data-cap="<b>Prism x Bain</b>, a licensing plan and an AI reading pilot"><div class="pc k-min"><b>+2% EBITDA</b><small>Base case in our licensing model</small></div><div class="pc"><img src="assets/prism_bramble.webp" alt=""></div><div class="pc k-cob"><b>Prism x Bain</b><small>Case competition, team of three</small></div></div>
+      <div class="grp" data-cap="<b>Treasury, OFAC</b>, Power BI for six senior directors"><div class="pc k-sky"><b>500+ spaces</b><small>Floor plan inventory</small></div><div class="pc k-cob"><b>A day, down to 20 minutes</b><small>Per floor plan revision</small></div><div class="pc k-min"><b>20+ data sources</b><small>In one Power BI dashboard</small></div></div>
+      <div class="grp" data-cap="<b>Harper</b>, a voice course planner you can try"><div class="pc k-ink"><b>“Plan my Econ major”</b><small>Say it out loud; Harper builds the four years</small></div><div class="pc k-sky"><b>40 classmates</b><small>used it to register for Winter courses</small></div><div class="pc k-cob"><b>Try it</b><small>kshekhtman.github.io/harper</small></div></div>
+      <div class="grp" data-cap="<b>Prism x Bain</b>, a licensing plan and an AI reading pilot"><div class="pc k-min"><b>+2% EBITDA</b><small>Base case in our licensing model</small></div><div class="pc ch"><img src="assets/bramble.webp" alt=""></div><div class="pc k-cob"><b>Prism x Bain</b><small>Case competition, team of three</small></div></div>
       <p class="cap" id="idxcap"></p>
     </div>
   </div>
@@ -392,11 +395,19 @@ html.gs .idx .pinbox{position:sticky;top:0;height:100svh}
     </article>
 
     <article class="case2" id="c-ofac" aria-labelledby="t2">
-      <div class="fr"><figure><img src="assets/treasury_seal.webp" alt="Kyle in a suit gesturing to the Department of the Treasury seal on the building wall" width="1086" height="724" loading="lazy"></figure></div>
+      <div class="fr">
+        <ol class="flow2" aria-label="How the dashboard came together">
+          <li><span>Before</span><b>20+ sources, and the same measure showed different values</b></li>
+          <li><span>I traced</span><b>Each conflict back to its source Excel file</b></li>
+          <li><span>I rebuilt</span><b>The DAX and Power Query logic in one Power BI dashboard</b></li>
+          <li><span>Now</span><b>Six senior directors see one value for each measure</b></li>
+          <p>A sketch; no Treasury data shown.</p>
+        </ol>
+      </div>
       <div>
         <h3 class="ttl" id="t2">U.S. Treasury, OFAC</h3>
         <p class="meta">Operations Data Analyst Intern, Jun to Aug 2026</p>
-        <p class="win">One number per measure, in a Power BI dashboard for six senior directors.</p>
+        <p class="win">One Power BI dashboard for six senior directors, built from 20+ sources.</p>
         <ol class="steps2">
           <li><span class="pill">01</span><h4>Context</h4><p>Six senior directors pulled operations numbers from more than 20 separate sources, and the same measure showed different values in different places.</p></li>
           <li><span class="pill">02</span><h4>What I did</h4><p>I built a Power BI dashboard from 20+ sources, traced the conflicting figures back to the source Excel files and rewrote the DAX and Power Query logic. Then I trained my supervisors to maintain it.</p></li>
@@ -407,7 +418,7 @@ html.gs .idx .pinbox{position:sticky;top:0;height:100svh}
     </article>
 
     <article class="case2" id="c-harper" aria-labelledby="t3">
-      <div class="fr"><figure data-cursor="Play"><video id="hv" src="assets/harper.mp4" poster="assets/harper_poster.jpg" muted loop playsinline preload="none" aria-label="Screen recording: Harper builds a four-year Economics plan, picks the core, adds a study-abroad quarter and fixes conflicts"></video><button type="button" class="vbtn" id="hvb" aria-pressed="false"><span class="ic" aria-hidden="true"></span>Demo</button></figure></div>
+      <div class="fr"><figure data-cursor="Play"><video id="hv" src="assets/harper.mp4" poster="assets/harper_poster.jpg" muted loop playsinline preload="none" aria-label="Screen recording: Harper builds a four-year Economics plan, picks the core, adds a study-abroad quarter and fixes conflicts"></video><button type="button" class="vbtn" id="hvb" aria-pressed="false"><span class="ic" aria-hidden="true"></span>Demo</button></figure><a class="demo try" href="https://kshekhtman.github.io/harper/" data-cursor="Open">Try Harper yourself</a></div>
       <div>
         <h3 class="ttl" id="t3"><a href="https://kshekhtman.github.io/harper/" data-cursor="Open">Harper</a></h3>
         <p class="meta">Kappa Theta Pi Voice AI Mini-Hack, solo, Oct 2026</p>
@@ -483,7 +494,7 @@ html.gs .idx .pinbox{position:sticky;top:0;height:100svh}
 <section class="lt sec2 about2" id="about" aria-labelledby="a-h" style="padding-top:0">
   <div class="wrap">
     <h2 class="h" id="a-h">From Buford → to Chicago</h2>
-    <div class="stagebox"><div class="frame" id="aboutFrame"><img src="assets/about.webp" alt="Kyle smiling on a hilltop above a city of red roofs" width="1024" height="768" loading="lazy"></div></div>
+    <div class="stagebox"><div class="frame" id="aboutFrame"><img src="assets/about.webp" alt="Kyle smiling outdoors" width="1024" height="768" loading="lazy"></div></div>
     <div class="words2">
       <p><b>I’ve always loved thinking about how current systems can improve.</b>I’m from Buford, Georgia, a suburb in the Metro Atlanta area. By blending my passion for working with technology and business, I found myself studying Economics and Data Science.</p>
       <p><b>Solving problems with data and tools.</b>I’m a sophomore at the University of Chicago and a Global Commercial Operations intern at SteelSeries. I want to keep solving problems for clients, teams and companies.</p>
@@ -546,9 +557,9 @@ const tick=()=>{$('clock').textContent=new Intl.DateTimeFormat('en-US',{timeZone
 
 // the deck: every card is a real fact or a real photo from the year
 const D=[
- ['ph','assets/treasury_card.webp','Treasury, OFAC'],['k-cob','SteelSeries','Global Commercial Operations'],['k-tan','20 min','a floor plan revision, Treasury'],
- ['ph','assets/h4.jpg','Harper, voice course planner'],['k-cre','OFAC','U.S. Treasury, summer 2026'],['k-but','2nd','of 13, Jane Street Estimathon'],
- ['k-ink','500+','spaces mapped for a floor plan'],['ph','assets/c_about.jpg','Somewhere with red roofs'],['k-sky','Harper','40 classmates used it'],
+ ['k-cre','OFAC','Treasury, summer 2026'],['k-cob','SteelSeries','Global Commercial Operations'],['k-tan','20 min','a floor plan revision, Treasury'],
+ ['ph','assets/h4.jpg','Harper, voice course planner'],['k-sky','6','senior directors, one dashboard'],['k-but','2nd','of 13, Jane Street Estimathon'],
+ ['k-ink','500+','spaces mapped for a floor plan'],['ph','assets/c_about.jpg','Kyle'],['k-sky','Harper','40 classmates used it'],
  ['k-cob','~400','problem sets a week'],['ph','assets/prism_bramble.webp','Bramble, Prism x Bain'],['k-min','Prism x Bain','case competition'],
  ['k-tan','3.77','GPA, UChicago'],['ph','assets/harper_talk.webp','Talk to Harper'],['k-but','$183K+','travel booked, Fora'],
  ['k-ink','Econ + Data','University of Chicago, 2029'],['k-sky','63','new student orgs reviewed'],['ph','assets/h10.jpg','Harper, building a plan'],
@@ -726,8 +737,8 @@ if(!ok){
 
   // 7 send-off: cards drift through the light, then the footer wordmark builds and the tile fans
   {
-    const fly=$('fly');const pick=[0,2,4,5,7,9,12,14,16,19,20,23];
-    fly.innerHTML=pick.map(i=>{const d=D[i];return d[0]==='ph'?`<div class="pc2"><img src="${d[1]}" alt=""></div>`:d[0]==='seal'?`<div class="pc2 k-seal"><img src="${d[1]}" alt=""></div>`:`<div class="pc2 ${d[0]}"><b>${esc(d[1].length>6?d[1].split(' ')[0]:d[1])}</b></div>`;}).join('');
+    const fly=$('fly');const F=[['k-cob','40','Harper users'],['k-min','2nd','Estimathon'],['k-sky','500+','spaces mapped'],['k-ink','~400','problem sets a week'],['k-tan','144','residents'],['k-sky','63','orgs reviewed'],['k-min','3.77','GPA'],['k-cob','$183K+','travel booked'],['k-sky','20 min','per revision'],['k-ink','6','senior directors'],['k-min','BMC','Bloomberg'],['k-cob','MLT','Career Prep']];
+    fly.innerHTML=F.map(d=>`<div class="pc2 ${d[0]}"><b>${esc(d[1])}</b><small>${esc(d[2])}</small></div>`).join('');
     const pcs=[...fly.children];
     pcs.forEach((p,i)=>{const side=i%2?1:-1;gsap.set(p,{left:(side<0?4+((i*13)%26):70+((i*11)%24))+'%',top:(8+((i*29)%74))+'%',rotate:(i%5-2)*9});
       gsap.fromTo(p,{y:220+i*12,rotate:(i%5-2)*18},{y:-160-i*10,rotate:(i%5-2)*4,ease:'none',scrollTrigger:{trigger:'#contact',start:'top bottom',end:'bottom top',scrub:1}});});
