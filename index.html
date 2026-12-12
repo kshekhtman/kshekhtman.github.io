@@ -96,6 +96,7 @@ html.three .stage{position:sticky;top:0;height:100svh}
 .world{position:absolute;left:50%;top:50%;transform-style:preserve-3d}
 .card{position:absolute;left:0;top:0;width:var(--cw);height:calc(var(--cw) * 1.34);margin:calc(var(--cw) * -.67) 0 0 calc(var(--cw) * -.5);border-radius:10px;overflow:hidden;backface-visibility:visible;will-change:transform;box-shadow:0 30px 60px -30px rgb(var(--shade)/.8);display:flex;flex-direction:column;justify-content:space-between;padding:12px;color:var(--ink)}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.ch{background:#fdfbf5;color:var(--pk);justify-content:flex-end}.card.ch img{object-fit:contain;padding:10% 12% 26%}.card.ch small{position:relative}
 .card b{font:400 calc(var(--cw) * .3)/.9 var(--serif);letter-spacing:-.03em}
 .card i{font:italic 400 calc(var(--cw) * .2)/.95 var(--serifi)}
 .card small{font:500 11px/1.25 var(--sans);opacity:.8}
@@ -558,16 +559,17 @@ const tick=()=>{$('clock').textContent=new Intl.DateTimeFormat('en-US',{timeZone
 // the deck: every card is a real fact or a real photo from the year
 const D=[
  ['k-cre','OFAC','Treasury, summer 2026'],['k-cob','SteelSeries','Global Commercial Operations'],['k-tan','20 min','a floor plan revision, Treasury'],
- ['ph','assets/h4.jpg','Harper, voice course planner'],['k-sky','6','senior directors, one dashboard'],['k-but','2nd','of 13, Jane Street Estimathon'],
+ ['k-ink','Harper','a course planner you talk to'],['k-sky','6','senior directors, one dashboard'],['k-but','2nd','of 13, Jane Street Estimathon'],
  ['k-ink','500+','spaces mapped for a floor plan'],['ph','assets/c_about.jpg','Kyle'],['k-sky','Harper','40 classmates used it'],
- ['k-cob','~400','problem sets a week'],['ph','assets/prism_bramble.webp','Bramble, Prism x Bain'],['k-min','Prism x Bain','case competition'],
- ['k-tan','3.77','GPA, UChicago'],['ph','assets/harper_talk.webp','Talk to Harper'],['k-but','$183K+','travel booked, Fora'],
- ['k-ink','Econ + Data','University of Chicago, 2029'],['k-sky','63','new student orgs reviewed'],['ph','assets/h10.jpg','Harper, building a plan'],
+ ['k-cob','~400','problem sets a week'],['ch','assets/bramble.webp','Bramble, Prism x Bain'],['k-min','Prism x Bain','case competition'],
+ ['k-tan','3.77','GPA, UChicago'],['k-cre','Food','Recovery Network volunteer'],['k-but','$183K+','travel booked, Fora'],
+ ['k-ink','Econ + Data','University of Chicago, 2029'],['k-sky','63','new student orgs reviewed'],['k-cob','USG','student government committee'],
  ['k-cre','MLT','Career Prep Fellow'],['k-tan','144','residents, one overnight event'],['k-cob','BMC','Bloomberg Market Concepts'],
- ['ph','assets/harper_check.webp','Harper, checking a plan'],['k-min','Red Cross','student volunteer'],['k-but','40','classmates, one planner']
+ ['k-sky','Fora','independent travel advisor'],['k-min','Red Cross','student volunteer'],['k-but','40','classmates, one planner']
 ];
 const cardHTML=d=>{
   if(d[0]==='ph')return `<div class="card ph"><img src="${d[1]}" alt="" loading="lazy"><small>${esc(d[2])}</small></div>`;
+  if(d[0]==='ch')return `<div class="card ch"><img src="${d[1]}" alt="" loading="lazy"><small>${esc(d[2])}</small></div>`;
   if(d[0]==='seal')return `<div class="card k-seal"><img src="${d[1]}" alt=""><small style="color:var(--white);position:relative">${esc(d[2])}</small></div>`;
   const long=d[1].length>5;
   return `<div class="card ${d[0]}">${long?`<i>${esc(d[1])}</i>`:`<b>${esc(d[1])}</b>`}<small>${esc(d[2])}</small></div>`;
